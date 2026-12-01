@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(config|actions|views|migrations|scripts)(/|$) - [F,L,NC]
+<FilesMatch "^(database\.sql|README\.md)$">
+    Require all denied
+</FilesMatch>

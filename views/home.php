@@ -34,14 +34,9 @@ declare(strict_types=1);
             </div>
             <div class="hero-trust-row"><span class="trust-icon">✓</span><span>Katalog, peminjaman, dan riwayat dalam satu tempat</span></div>
         </div>
-        <div class="library-hero-visual" aria-label="Ilustrasi rak buku perpustakaan" role="img">
-            <div class="visual-glow"></div><div class="visual-window"><span class="window-light"></span><span class="shelf-line shelf-one"></span><span class="shelf-line shelf-two"></span>
-                <div class="shelf-books shelf-books-top"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="shelf-books shelf-books-bottom"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="reading-table"><span></span><b></b></div>
-            </div>
-            <div class="floating-book-card"><span class="mini-cover cover-blue">Si</span><span><strong>Mulai jelajahi</strong><small>Temukan bacaan berikutnya</small></span><b aria-hidden="true">↗</b></div>
-            <div class="visual-caption"><span></span> Ruang untuk terus belajar</div>
+        <div class="library-hero-visual">
+            <img class="library-hero-photo" src="assets/library-reading-room.jpg" alt="Ruang baca dengan rak buku dan meja belajar">
+            <div class="library-photo-caption"><span></span> Ruang untuk terus belajar</div>
         </div>
     </section>
     <section class="quick-search" aria-labelledby="search-heading">

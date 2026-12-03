@@ -60,5 +60,6 @@ declare(strict_types=1);
     <section class="home-notice"><div class="notice-symbol" aria-hidden="true">i</div><div><p class="section-kicker">INFO PEMINJAMAN</p><h2>Siap memilih bacaan?</h2><p>Anggota dapat meminjam maksimal 3 buku. Lama peminjaman 7 hari, dengan denda Rp1.000 per hari jika terlambat.</p></div><a href="index.php?page=register">Daftar anggota <span aria-hidden="true">→</span></a></section>
 </main>
 <footer class="site-footer library-footer"><a class="footer-brand" href="index.php?page=home">SiPUS</a><span>Perpustakaan Sekolah</span><span class="footer-copy">© SiPUS · Sistem perpustakaan sekolah</span></footer>
+<script src="assets/app.js" defer></script>
 </body>
 </html>

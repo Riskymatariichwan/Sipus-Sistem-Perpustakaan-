@@ -20,7 +20,7 @@ unset($_SESSION['register_error']);
     <h1>Buat akun SiPUS</h1>
     <p class="muted">Daftar sebagai anggota perpustakaan untuk menggunakan SiPUS.</p>
     <?php if ($error !== ''): ?><p class="alert" role="alert"><?= e((string) $error) ?></p><?php endif; ?>
-    <form method="post" action="index.php?action=register">
+    <form method="post" action="index.php?action=register" data-password-match>
         <input type="hidden" name="csrf_token" value="<?= e(csrf_token()) ?>">
         <label for="name">Nama lengkap</label>
         <input id="name" name="name" type="text" maxlength="100" autocomplete="name" required>
@@ -29,12 +29,13 @@ unset($_SESSION['register_error']);
         <label for="class_name">Kelas <span class="optional">(opsional)</span></label>
         <input id="class_name" name="class_name" type="text" maxlength="50" placeholder="Contoh: XI PPLG 1">
         <label for="password">Kata sandi</label>
-        <input id="password" name="password" type="password" minlength="8" autocomplete="new-password" required>
+        <input id="password" name="password" type="password" minlength="8" autocomplete="new-password" data-password required>
         <label for="password_confirmation">Konfirmasi kata sandi</label>
-        <input id="password_confirmation" name="password_confirmation" type="password" minlength="8" autocomplete="new-password" required>
+        <input id="password_confirmation" name="password_confirmation" type="password" minlength="8" autocomplete="new-password" data-password-confirmation required>
         <button type="submit">Daftar</button>
     </form>
     <p class="auth-links">Sudah punya akun? <a href="index.php?page=login">Masuk</a></p>
 </main>
+<script src="assets/app.js" defer></script>
 </body>
 </html>

@@ -33,5 +33,6 @@ unset($_SESSION['register_success']);
     </form>
     <p class="auth-links">Belum punya akun? <a href="index.php?page=register">Daftar sebagai anggota</a></p>
 </main>
+<script src="assets/app.js" defer></script>
 </body>
 </html>
